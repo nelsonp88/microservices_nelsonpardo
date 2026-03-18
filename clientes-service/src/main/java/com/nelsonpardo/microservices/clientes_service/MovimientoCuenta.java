@@ -1,0 +1,86 @@
+package com.nelsonpardo.microservices.clientes_service;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+public class MovimientoCuenta {
+	private Integer idMovimientoCuenta;
+	private Cuenta cuenta;
+	private LocalDateTime fecha;
+	private String tipoMovimiento;
+	private BigDecimal valor;
+	private BigDecimal saldo;
+	
+	/*public MovimientoCuenta(Integer idMovimientoCuenta, Integer idCuenta, LocalDateTime fecha, String tipoMovimiento,
+			BigDecimal valor, BigDecimal saldo) {
+		super();
+		this.idMovimientoCuenta = idMovimientoCuenta;
+		//this.idCuenta = idCuenta;
+		this.fecha = fecha;
+		this.tipoMovimiento = tipoMovimiento;
+		this.valor = valor;
+		this.saldo = saldo;
+	}*/
+
+	public Integer getIdMovimientoCuenta() {
+		return idMovimientoCuenta;
+	}
+
+	public void setIdMovimientoCuenta(Integer idMovimientoCuenta) {
+		this.idMovimientoCuenta = idMovimientoCuenta;
+	}
+
+	/*public Integer getIdCuenta() {
+		return idCuenta;
+	}
+
+	public void setIdCuenta(Integer idCuenta) {
+		this.idCuenta = idCuenta;
+	}*/
+
+	public LocalDateTime getFecha() {
+		return fecha;
+	}
+
+	public void setFecha(LocalDateTime fecha) {
+		this.fecha = fecha;
+	}
+
+	public String getTipoMovimiento() {
+		return tipoMovimiento;
+	}
+
+	public void setTipoMovimiento(String tipoMovimiento) {
+		this.tipoMovimiento = tipoMovimiento;
+	}
+
+	public BigDecimal getValor() {
+		return valor;
+	}
+
+	public void setValor(BigDecimal valor) {
+		this.valor = valor;
+	}
+
+	public BigDecimal getSaldo() {
+		return saldo;
+	}
+
+	public void setSaldo(BigDecimal saldo) {
+		this.saldo = saldo;
+	}
+
+	public Cuenta getCuenta() {
+		return cuenta;
+	}
+
+	public void setCuenta(Cuenta cuenta) {
+		this.cuenta = cuenta;
+	}
+
+	@Override
+	public String toString() {
+		return "MovimientoCuenta [idMovimientoCuenta=" + idMovimientoCuenta + ",  fecha="
+				+ fecha + ", tipoMovimiento=" + tipoMovimiento + ", valor=" + valor + ", saldo=" + saldo + "]";
+	}
+}
